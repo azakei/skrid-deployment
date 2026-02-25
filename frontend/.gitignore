@@ -1,0 +1,25 @@
+node_modules/
+venv/
+
+docs/
+
+assets/*
+!assets/client/
+!assets/client/src/*
+!assets/README.md
+
+# Exclure les sons du piano
+*.mp3
+
+# Exclure les images de ressources (si vous ne voulez pas les versionner)
+*.png
+*.jpg
+*.svg
+*.ico
+
+package-lock.json
+
+.database_password
+.env
+.DS_Store
+

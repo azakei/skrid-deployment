@@ -1,0 +1,21 @@
+*.cypher
+*.mp3
+*.pyc
+*.csv
+
+__pycache__/
+venv/
+CSV/
+latex/
+queries/
+test_queries/
+
+audio/
+!src/audio/
+
+# Environnements
+.venv/
+
+# Benchmark data artifacts generated under scripts/
+scripts/data/
+scripts/performance_log.csv

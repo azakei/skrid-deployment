@@ -1,0 +1,21 @@
+.env
+
+# client/
+# frontend/
+# backend/
+# data-ingestion/
+# data/
+
+neo4j/neo4j_data/
+
+# Windows metadata
+*:Zone.Identifier
+
+# Database dumps
+*.dump
+
+# Java plugins (optionnel, mais recommandé si tu peux les télécharger via un script)
+*.jar
+
+# Environnement
+.env
